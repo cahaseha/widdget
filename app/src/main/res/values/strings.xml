@@ -2,8 +2,8 @@
     <string name="app_name">Bugün Neredeyim?</string>
     <string name="widget_name">Bugün Neredeyim?</string>
     <string name="widget_description">Dr. Çağrı Taşpınar günlük görev yeri</string>
-    <string name="widget_placeholder">Bugün '...' buradasın</string>
+    <string name="widget_placeholder">Bugün ... buradasın</string>
     <string name="doctor_label">Dr. Çağrı Taşpınar • Sincan EAH Çocuk Sağlığı</string>
     <string name="btn_refresh">Şimdi Yenile</string>
-    <string name="btn_add_widget">Widget'ı Ana Ekrana Ekle</string>
+    <string name="btn_add_widget">Ana Ekrana Widget Ekle</string>
 </resources>
