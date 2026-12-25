@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.CagriNobetWidget" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F766E</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="app_bg">#F4F7F6</color>
+    <color name="widget_bg">#F2FFFFFF</color>
+    <color name="widget_stroke">#1F0F766E</color>
+    <color name="widget_text">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+</resources>
