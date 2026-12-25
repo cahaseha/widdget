@@ -163,7 +163,7 @@ object ScheduleParser {
 
     private fun cleanText(raw: String): String {
         return raw.replace(' ', ' ')
-            .replace(Regex("\s+"), " ")
+            .replace(Regex("\\s+"), " ")
             .trim()
     }
 
@@ -177,7 +177,7 @@ object ScheduleParser {
             .replace('Ş', 'S')
             .replace('Ü', 'U')
             .replace(Regex("[^A-Z0-9 ]"), " ")
-            .replace(Regex("\s+"), " ")
+            .replace(Regex("\\s+"), " ")
             .trim()
     }
 }
